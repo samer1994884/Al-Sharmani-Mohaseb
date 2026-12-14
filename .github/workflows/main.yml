@@ -30,7 +30,7 @@ jobs:
           unzip -o al_sharmani_mohaseb_source_v2_fixed.zip
 
       - name: Build APK
-        run: gradle -p project assembleDebug
+        run: gradle -p project -c project/settings.gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
